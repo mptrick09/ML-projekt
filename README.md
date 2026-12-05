@@ -9,7 +9,7 @@ Raucherstatus und Region.
 ## Ergebnis auf einen Blick
 
 - Bestes Modell: **lineare Regression mit zwei zusätzlichen Merkmalen**, **R² = 0,91** auf den Testdaten
-- Mittlerer Fehler ≈ **2.400 $** (Baseline-Modell: ≈ 9.900 $)
+- Mittlerer Fehler ≈ **2.400 USD** (Baseline-Modell: ≈ 9.900 USD)
 - Wichtigste Erkenntnis: **Raucher mit einem BMI ab 30** haben deutlich höhere Kosten. Dieses
   Interaktionsmerkmal hebt das R² der linearen Regression von 0,81 auf 0,91.
 
@@ -29,7 +29,7 @@ Raucherstatus und Region.
 | `children` | Anzahl der mitversicherten Kinder |
 | `smoker` | Raucher (ja/nein) |
 | `region` | Wohnregion in den USA |
-| `charges` | Versicherungskosten pro Jahr in $ (Zielvariable) |
+| `charges` | Versicherungskosten pro Jahr in USD (Zielvariable) |
 
 ## Vorgehen
 
@@ -46,15 +46,15 @@ Raucherstatus und Region.
 
 ![Verteilung der Kosten und Zusammenhang mit Alter und BMI](images/explorative_analyse.png)
 
-- Die Kosten sind stark rechtsschief: Mittelwert ≈ 13.270 $, Median ≈ 9.380 $.
-- Raucher zahlen im Schnitt ≈ 32.000 $, Nichtraucher ≈ 8.400 $ (Korrelation 0,79).
+- Die Kosten sind stark rechtsschief: Mittelwert ≈ 13.270 USD, Median ≈ 9.380 USD.
+- Raucher zahlen im Schnitt ≈ 32.000 USD, Nichtraucher ≈ 8.400 USD (Korrelation 0,79).
 - Das Alter erhöht die Kosten bei allen gleichmäßig.
 - Der BMI allein spielt kaum eine Rolle – **bei Rauchern** springen die Kosten aber ab einem BMI von 30
   deutlich nach oben (rote Punkte rechts der gestrichelten Linie).
 
 ## Modellvergleich (Testdaten, 268 Personen)
 
-| Modell | MAE ($) | RMSE ($) | R² |
+| Modell | MAE (USD) | RMSE (USD) | R² |
 |---|---|---|---|
 | **Lineare Regression + Feature Engineering** | **2.369** | **4.142** | **0,907** |
 | Gradient Boosting | 2.516 | 4.260 | 0,901 |
